@@ -1,0 +1,21 @@
+python -m streamlit run app.pys
+
+
+Parameter	        Value
+Air Temperature	        303
+Process Temperature	312
+Rotational Speed	2800
+Torque	                65
+Tool Wear	        220
+Machine Type    	H
+
+
+
+
+Parameter	        Value
+Air Temperature	        304
+Process Temperature	313
+Rotational Speed	1300
+Torque	                70
+Tool Wear	        250
+Machine Type	        L
