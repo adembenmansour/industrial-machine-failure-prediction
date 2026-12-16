@@ -1,7 +1,7 @@
 # Industrial Machine Failure Prediction
 ## 🚀 Live Demo
 
-[Click here to try the application](YOUR_STREAMLIT_URL)
+[Click here to try the application]([YOUR_STREAMLIT_URL](https://industrial-machine-failure-prediction-enmi7y9fusfzwfhcrmjdzm.streamlit.app/))
 
 ## Project Overview
 
