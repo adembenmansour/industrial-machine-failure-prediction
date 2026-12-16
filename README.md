@@ -1,4 +1,7 @@
 # Industrial Machine Failure Prediction
+## 🚀 Live Demo
+
+[Click here to try the application](YOUR_STREAMLIT_URL)
 
 ## Project Overview
 
